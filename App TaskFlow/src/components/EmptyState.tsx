@@ -1,0 +1,3 @@
+import React from 'react';import {View,Text,StyleSheet} from 'react-native';
+export function EmptyState(){return <View style={s.box}><Text style={s.emoji}>📝</Text><Text style={s.title}>Nenhuma tarefa por aqui</Text><Text style={s.sub}>Toque em “Nova tarefa” para organizar seu dia.</Text></View>}
+const s=StyleSheet.create({box:{alignItems:'center',padding:32,marginTop:25},emoji:{fontSize:42,marginBottom:12},title:{fontSize:17,fontWeight:'800',color:'#20243A'},sub:{color:'#777E91',textAlign:'center',marginTop:8,lineHeight:20}});
